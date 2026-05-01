@@ -1,0 +1,10 @@
+# .gitignore
+venv/
+.env
+*.pyc
+__pycache__/
+data/alerts.log
+*.xlsx
+*.csv
+*.json   # если tickers.json содержит секреты – раскомментируйте
+# Если у вас есть файл с токеном отдельно – его тоже исключите
